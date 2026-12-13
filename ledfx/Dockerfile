@@ -29,7 +29,7 @@ RUN \
         py3-pip=26.1.2-r1 \
         python3=3.14.11-r0 \
     \
-    && pip3 install -r /tmp/requirements.txt \
+    && pip3 install --break-system-packages -r /tmp/requirements.txt \
     \
     && apk del --no-cache --purge .build-dependencies \
     && rm -fr \
