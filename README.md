@@ -6,9 +6,6 @@
 
 ![Supports aarch64 Architecture][aarch64-shield]
 ![Supports amd64 Architecture][amd64-shield]
-![Supports armhf Architecture][armhf-shield]
-![Supports armv7 Architecture][armv7-shield]
-![Supports i386 Architecture][i386-shield]
 
 [![Github Actions][github-actions-shield]][github-actions]
 ![Project Maintenance][maintenance-shield]
@@ -96,8 +93,6 @@ SOFTWARE.
 
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
-[armhf-shield]: https://img.shields.io/badge/armhf-yes-green.svg
-[armv7-shield]: https://img.shields.io/badge/armv7-yes-green.svg
 [buymeacoffee-shield]: https://www.buymeacoffee.com/assets/img/guidelines/download-assets-sm-2.svg
 [buymeacoffee]: https://www.buymeacoffee.com/sinclairpaul
 [commits-shield]: https://img.shields.io/github/commit-activity/y/hassio-addons/addon-ledfx.svg
@@ -111,7 +106,6 @@ SOFTWARE.
 [forum]: https://community.home-assistant.io/t/community-hass-io-xxxxx/xxxxx
 [github-actions-shield]: https://github.com/hassio-addons/addon-ledfx/workflows/CI/badge.svg
 [github-actions]: https://github.com/hassio-addons/addon-ledfx/actions
-[i386-shield]: https://img.shields.io/badge/i386-yes-green.svg
 [issue]: https://github.com/hassio-addons/addon-ledfx/issues
 [license-shield]: https://img.shields.io/github/license/hassio-addons/addon-ledfx.svg
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2022.svg
