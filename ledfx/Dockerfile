@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/base:13.0.0
+ARG BUILD_FROM=ghcr.io/hassio-addons/base:21.1.1
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
@@ -12,21 +12,21 @@ COPY requirements.txt /tmp/
 # hadolint ignore=DL3042
 RUN \
     apk add --no-cache --virtual .build-dependencies \
-        build-base=0.5-r3 \
-        cython=0.29.32-r0 \
-        python3-dev=3.10.9-r1 \
-        zlib-dev=1.2.13-r0 \
-        linux-headers=5.19.5-r0 \
+        build-base=0.5-r4 \
+        cython=3.2.4-r2 \
+        python3-dev=3.14.11-r0 \
+        zlib-dev=1.4-r0 \
+        linux-headers=7.0.0-r1 \
     && apk add --no-cache \
-        alsa-plugins-pulse=1.2.7.1-r0 \
-        ffmpeg-libs=5.1.2-r1 \
-        nginx=1.22.1-r0 \
-        portaudio-dev=19.7.0-r0 \
-        pulseaudio-alsa=16.1-r6 \
-        pulseaudio=16.1-r6 \
-        py3-packaging=21.3-r2 \
-        py3-pip=22.3.1-r1 \
-        python3=3.10.9-r1 \
+        alsa-plugins-pulse=1.2.12-r2 \
+        ffmpeg-libs=8.1.4-r0 \
+        nginx=1.30.9-r0 \
+        portaudio-dev=19.7.0-r3 \
+        pulseaudio-alsa=17.0-r7 \
+        pulseaudio=17.0-r7 \
+        py3-packaging=26.2-r0 \
+        py3-pip=26.1.2-r1 \
+        python3=3.14.11-r0 \
     \
     && pip3 install -r /tmp/requirements.txt \
     \
