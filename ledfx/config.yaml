@@ -6,7 +6,6 @@ description: A network based LED effect controller with support for advanced rea
 url: https://github.com/hassio-addons/addon-ledfx
 ingress: true
 ingress_port: 8099
-codenotary: codenotary@frenck.dev
 webui: "[PROTO:ssl]://[HOST]:[PORT:80]"
 audio: true
 init: false
