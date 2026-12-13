@@ -14,6 +14,7 @@ RUN \
     apk add --no-cache --virtual .build-dependencies \
         build-base=0.5-r4 \
         cython=3.2.4-r2 \
+        git=2.54.1-r0 \
         python3-dev=3.14.11-r0 \
         zlib-dev=1.4-r0 \
         linux-headers=7.0.0-r1 \
